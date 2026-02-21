@@ -1,0 +1,7 @@
+.venv
+.idea
+.vscode
+
+domains.txt
+free.txt
+taken.txt
